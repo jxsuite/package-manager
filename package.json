@@ -6,6 +6,6 @@
   "license": "MIT",
   "type": "module",
   "dependencies": {
-    "@jxsuite/server": "9.4.0"
+    "@jxsuite/server": "9.4.1"
   }
 }
